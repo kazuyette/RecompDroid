@@ -59,11 +59,15 @@ views X / Y / D-pad up / D-pad down, Coin = Select, Start.
 
 Each game card shows `app/src/main/assets/thumbs/<module id>.webp` (animated, looping, 320x240), made from frames
 rendered by the game's own headless runner: `python tools/make_thumbnail.py "<frames>/*.bmp" app/src/main/assets/thumbs/<id>.webp`.
-Scud Race: `SCUD_GL=1 SCUD_FROM=4800 scud_test ... 5490 4 <prefix>` (attract race demo). Not for a public repo.
+Scud Race: `SCUD_GL=1 SCUD_FROM=4800 scud_test ... 5490 4 <prefix>` (attract race demo). Thumbnails are pictures of the games: they stay out of git.
 
 ## Building
 
-Cloud/Linux: `./build.sh` (needs `ANDROID_HOME` with platform 35, build-tools 35.0.0, NDK 27.2.12479018, CMake 3.22.1).
+Linux / macOS: `./build.sh` (needs JDK 17 and the Android SDK - `ANDROID_HOME`, or `sdk.dir=` in `local.properties` -
+with platform 35, build-tools 35.0.0, NDK 27.2.12479018, CMake 3.22.1). Output: `release/RecompDroid-<version>.apk`.
+
+Out of the box this builds the app and the test module. The game modules are built from their own projects (not in
+this repository) with the `-P...Dir=` options below; players install them as `.rdpack` files.
 
 With Scud Race (the recompiled C++ is generated, not stored: `Scud Race/tools/recomp/regen.sh`, as for the PC build):
 

@@ -7,16 +7,16 @@
 #define RECOMPDR_VER_MAJOR 0
 #define RECOMPDR_VER_MINOR 15
 #define RECOMPDR_VER_PATCH 0
-#define RECOMPDR_VER_BUILD 14
+#define RECOMPDR_VER_BUILD 5
 #define RECOMPDR_VERSION "0.15.0"
-#define RECOMPDR_VERSION_FULL "0.15.0+b14.gba962bc.dirty"
+#define RECOMPDR_VERSION_FULL "0.15.0+b5.g54d8d45.dirty"
 /* generic aliases used by the common launcher */
 #define KIT_VER_MAJ 0
 #define KIT_VER_MIN 15
 #define KIT_VER_PAT 0
-#define KIT_VER_BUILD 14
+#define KIT_VER_BUILD 5
 #define KIT_VERSION "0.15.0"
-#define KIT_VERSION_FULL "0.15.0+b14.gba962bc.dirty"
+#define KIT_VERSION_FULL "0.15.0+b5.g54d8d45.dirty"
 #define KIT_NAME "recompdroid"
 #define KIT_EXE "game.exe"
 #endif
