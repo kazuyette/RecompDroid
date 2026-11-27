@@ -92,3 +92,7 @@ for the file manager), or `adb install -r release\RecompDroid-<version>.apk`.
 * Settings per game (filter level, controls layout, audio latency).
 * Side-loaded modules (copy `librd_*.so` into app storage) - to verify against Android's dlopen rules.
 * Gameshare (0.12.0): host a link game on one phone, join it from another, which gets the game if needed.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
