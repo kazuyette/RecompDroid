@@ -1,0 +1,20 @@
+.gradle/
+build/
+app/build/
+app/.cxx/
+local.properties
+.idea/
+*.iml
+# gallery thumbnails are pictures of the games: never in a public repo
+app/src/main/assets/thumbs/*.webp
+# signing key, builds and scratch: never in git
+keystore/
+release/
+_to_delete/
+*.apk
+*.rdpack
+__pycache__/
+
+# local only: notes, signing key description
+CLAUDE.md
+keystore.properties
